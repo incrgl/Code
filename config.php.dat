@@ -1,0 +1,12 @@
+<?php
+$servename ='localhost';
+$username ='root';
+$password ="";
+$dbname = 'user_db';
+
+$conn = mysqli_connect($servename, $username, $password, $dbname);
+
+if(!$conn){
+    die('Connection Failed: '.mysqli_connect_error());
+}
+?>
